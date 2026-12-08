@@ -1,3 +1,39 @@
+## 2026/10
+
+### Our IMWUT paper is now on press release!
+
+以下のIMWUTの論文の成果がプレスリリースされました．
+
+> Shunpei Norihama, Yuka Iwane, Jo Takezawa, Simo Hosio, Mari Hirano, Naomi Yamashita, and Koji Yatani. 2026. Two Modes of Reflection: How Temporal, Spatial, and Social Distances Affect Reflective Writing in Family Caregiving. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. 10, 3, Article 143 (September 2026), 32 pages. [https://doi.org/10.1145/3831973](https://doi.org/10.1145/3831973)
+
+[https://www.u-tokyo.ac.jp/focus/en/press/z0508_00472.html](https://www.u-tokyo.ac.jp/focus/en/press/z0508_00472.html)
+
+### We are presenting two papers in UbiComp 2026!
+
+UbiComp 2026において以下の2つのIMWUT論文を発表いたします．
+
+> Zefan Sramek, Sachinthya Lokuge, Tia Sternat, Martin A. Katzman, and Koji Yatani. 2025. Beyond the Feature Level: A Cluster Analysis of Feature-Level Social Media Behaviour Patterns, Maladaptive Use, and Psychological Well-Being. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. 9, 4, Article 210 (December 2025), 42 pages. [https://doi.org/10.1145/3770713](https://doi.org/10.1145/3770713)
+
+> Shunpei Norihama, Yuka Iwane, Jo Takezawa, Simo Hosio, Mari Hirano, Naomi Yamashita, and Koji Yatani. 2026. Two Modes of Reflection: How Temporal, Spatial, and Social Distances Affect Reflective Writing in Family Caregiving. Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. 10, 3, Article 143 (September 2026), 32 pages. [https://doi.org/10.1145/3831973](https://doi.org/10.1145/3831973)
+
+### Welcome, new members!
+
+博士課程1名，修士課程1名が入学しました．おめでとうございます．
+
+## 2026/6
+
+### 梅田（2026年3月修士修了）が情報処理学会全国大会にて大会優秀賞を受賞しました！
+
+梅田が第86回情報処理学会全国大会にて大会優秀賞を受賞しました．
+
+> 梅田悠哉，Jiayi Yang，Hui Guan，Lin Ya-Fang，山下直美，矢谷浩司．「混合言語を用いたテキストコミュニケーション体験の調査」
+
+### 矢谷が日本緩和医療学会学術大会にて講演を行います．
+
+矢谷が第31回日本緩和医療学会学術大会の委員会企画「委員会企画3： インシデントや医療事故に起因する精神的負担からの離職予防 – 生成AIの可能性を探る -」にて講演を行います．
+
+> 矢谷浩司．「ケアの場における人とAIのあり方」
+
 ## 2026/4
 
 ### Welcome, new members!
@@ -92,17 +128,13 @@ CHI 2026において3件の論文が採録となりました！
 
 11月に開催される情報処理学会HCI，UBI研究会にて，以下の4件の発表を行います．
 
-山中 駿, 中野 博貴, 矢谷 浩司．
-AIセルフクローンを用いた面接時の回答改善支援手法の検討
+> 山中 駿, 中野 博貴, 矢谷 浩司．  AIセルフクローンを用いた面接時の回答改善支援手法の検討
 
-中野 博貴, 竹澤 譲, 楊 期蘭, 矢谷 浩司．
-AIによる執筆を開示することで読み手の認識に及ぶ影響の理解に向けて
+> 中野 博貴, 竹澤 譲, 楊 期蘭, 矢谷 浩司．  AIによる執筆を開示することで読み手の認識に及ぶ影響の理解に向けて
 
-乘濵 駿平, 岩根 由佳, 竹澤 譲, ホシオ シモ, 平野 真理, 山下 直美, 矢谷 浩司．
-家族内ケアストレスの内省記述における時間・空間・社会的距離の影響の調査
+> 乘濵 駿平, 岩根 由佳, 竹澤 譲, ホシオ シモ, 平野 真理, 山下 直美, 矢谷 浩司．  家族内ケアストレスの内省記述における時間・空間・社会的距離の影響の調査
 
-篠田 和宏, マラクリヤ シルバン, 亀﨑 允啓, 矢谷 浩司．
-刺繍の縫い方の違いによる触覚特性の変化
+> 篠田 和宏, マラクリヤ シルバン, 亀﨑 允啓, 矢谷 浩司．  刺繍の縫い方の違いによる触覚特性の変化
 
 ## 2025/10
 
@@ -273,8 +305,7 @@ Sylvain Malacria（INRIA）さんがJSPS外国人招へい研究者としてIIS 
 
 UBI研究会で発表した以下の論文に対して，乘濵が学生奨励賞を受賞しました！
 
-乘濵 駿平, 耿 世嫻, 宮崎 翔, 佐藤 安理紗 ジエンジエラ, 下島 銀士, 平野 真理, ホシオ シモ, 矢谷 浩司．
-「筆記開示チャットボットにおけるストレス解消感を高める視覚フィードバックデザインの比較評価」
+> 乘濵 駿平, 耿 世嫻, 宮崎 翔, 佐藤 安理紗 ジエンジエラ, 下島 銀士, 平野 真理, ホシオ シモ, 矢谷 浩司．  「筆記開示チャットボットにおけるストレス解消感を高める視覚フィードバックデザインの比較評価」
 
 ## 2024/4
 
@@ -432,7 +463,7 @@ We have one paper accepted at DIS 2023!
 
 電子情報通信学会論文誌に以下の論文が掲載予定となりました．
 
-吉川 諒，落合 秀也，矢谷 浩司．2023．ボット判定の機会を活用した情報セキュリティ・倫理の学習手法の知識習得と知識持続効果の検証．電子情報通信学会論文誌（7月掲載予定)，
+> 吉川 諒，落合 秀也，矢谷 浩司．2023．ボット判定の機会を活用した情報セキュリティ・倫理の学習手法の知識習得と知識持続効果の検証．電子情報通信学会論文誌（7月掲載予定)，
 
 ### 大学院志望者向けのOpen Labを行います！
 

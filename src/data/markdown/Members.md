@@ -1,8 +1,8 @@
 ---
 intro_ja: |
-IIS Labには2026年4月現在，ポスドク1名，博士課程6名，修士課程7名，学部生4名，共同研究者・客員研究員2名が在籍しています．また現在までに，助教1名，博士9名，修士37名，学士49名，研究員・共同研究者・インターン生等18名を輩出いたしました（のべ人数）．
+IIS Labには2026年8月現在，ポスドク1名，博士課程6名，修士課程7名，学部生4名，共同研究者・客員研究員3名が在籍しています．また現在までに，助教1名，博士9名，修士37名，学士49名，研究員・共同研究者・インターン生等21名を輩出いたしました（のべ人数）．
 intro_en: |
-IIS Lab currently has 1 post-doctoral researcher, 6 doctoral students, 7 master students, 4 undergraduate students, and 2 visiting researcher and students as of April 2026. We also have alumni of 1 assistant professor, 9 Ph.D.s, 37 masters, 49 bachelors, and 18 intern/visiting students/visiting researchers in total so far.
+IIS Lab currently has 1 post-doctoral researcher, 6 doctoral students, 7 master students, 4 undergraduate students, and 3 visiting researcher and students as of August 2026. We also have alumni of 1 assistant professor, 9 Ph.D.s, 37 masters, 49 bachelors, and 21 intern/visiting students/visiting researchers in total so far.
 ---
 
 ## Professor (Lab Director) / 教授
@@ -46,20 +46,23 @@ IIS Lab currently has 1 post-doctoral researcher, 6 doctoral students, 7 master 
 | --- | --- | --- | --- |
 | Ren Yin | 尹 人 |  | 電子情報工学科 |
 | Yuta Omori | 大森 唯詩 |  | 電子情報工学科 |
-| Yudai Shimada | 島田 雄大 |  | 工学部電気電子工学科 |
+| Yudai Shimada | 島田 雄大 |  | 電気電子工学科 |
 | Haruma Tasaki | 田崎 晴真 |  | 電子情報工学科 |
 
 ## Visiting researchers / 共同研究者・客員研究員
 
 | nameEn | nameJa | url | affiliation |
 | --- | --- | --- | --- |
-| Le Fang | 方 楽 |  | from Hong Kong Polytechnic UniversityJanuary 2026 — June 2026 |
+| Nisha Devasia | デバシア ニシャ |  | from University of WashingtonJune 2026 — September 2026 |
+| Sharath Chandra Guntuku | グンタク シャラス |  | from University of PennsylvaniaMay 2026 — April 2027 |
 | Simo Hosio | ホシオ シモ | https://simohosio.com/ | from University of OuluApril 2022 — March 2027 |
 
 ## Alumni / 卒業生
 
 | nameEn | nameJa | url | affiliation |
 | --- | --- | --- | --- |
+| Reese Fairchild | フェアチャイルド リース |  | June 2026 — July 2026 as a visiting student from University of Washington |
+| Le Fang | 方 楽 |  | January 2026 — June 2026 as a visiting student from Hong Kong Polytechnic UniversityJune 2026 — July 2026 as a visiting student from University of Melbourne |
 | Chi-Lan Yang | 楊 期蘭 | https://sites.google.com/cyber.t.u-tokyo.ac.jp/chi-lan-yang/home | April 2023 — March 2026 as an Assistant Professor in 学際情報学府 |
 | Kazuhiro Shinoda | 篠田 和宏 | https://kcfnen1916.com/ | Class of 2025 (Ph.D., 学際情報学府先端表現情報学コース)Class of 2022（Master, 学際情報学府先端表現情報学コース）Class of 2020 (Bachelor, 工学部電子情報工学科)JSPS特別研究員(DC2) |
 | Zefan Sramek | シュラーメク ゼファン | http://zefansramek.net/research.php | Class of 2025 (Ph.D., 工学系研究科電気系工学専攻)Class of 2021 (Master, 工学系研究科電気系工学専攻) |

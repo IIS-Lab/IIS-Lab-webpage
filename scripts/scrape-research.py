@@ -327,28 +327,67 @@ def parse_entry_content(html_text: str, slug: str) -> list:
     return blocks
 
 
+def slug_from_thumb(url: str) -> str | None:
+    path = urllib.parse.urlparse(url).path
+    # e.g. /wp-content/uploads/cache/2026/03/embroidery-tactile-scaled/2020462300.jpg
+    parts = [p for p in path.split('/') if p]
+    if 'cache' in parts:
+        folder = parts[parts.index('cache') + 3] if parts.index('cache') + 3 < len(parts) else ''
+    else:
+        folder = Path(path).stem
+    folder = re.sub(r'-(?:scaled|1024x\d+|768x\d+|300x\d+)$', '', folder)
+    folder = re.sub(r'[^a-zA-Z0-9_-]', '', folder)
+    return folder or None
+
+
 def parse_list_page(html_text: str) -> list[dict]:
     items: list[dict] = []
-    for chunk in html_text.split('class="fg-item ')[1:]:
+    seen: set[str] = set()
+    # FooGallery markup varies: data-src-fg (lazy) or plain img src.
+    # Some unpublished/preview cards use ?p=... instead of /research/<slug>/.
+    for chunk in re.split(r'class="fg-item\b', html_text)[1:]:
         end = chunk.find('</figure>')
-        block = chunk[:end] if end > 0 else chunk[:3000]
+        block = chunk[:end] if end > 0 else chunk[:4000]
         href_match = re.search(r'href="(https://iis-lab.org/research/[^"]+)"', block)
+        if not href_match:
+            href_match = re.search(
+                r'href="(https://iis-lab.org/\?p=\d+(?:&amp;|&)preview=true)"',
+                block,
+            )
         img_match = re.search(r'data-src-fg="([^"]+)"', block)
+        if not img_match:
+            img_match = re.search(
+                r'<img[^>]+src="(https://iis-lab.org/wp-content/[^"]+)"',
+                block,
+            )
         title_match = re.search(r'data-caption-title="([^"]+)"', block)
+        if not title_match:
+            title_match = re.search(r'<img[^>]+title="([^"]+)"', block)
         if not href_match or not img_match:
             continue
-        href = href_match.group(1)
-        slug = href.rstrip('/').split('/')[-1]
+        href = h.unescape(href_match.group(1))
+        if '/research/' in href:
+            slug = href.rstrip('/').split('/')[-1]
+            source_url = href if href.endswith('/') else href + '/'
+        else:
+            slug = slug_from_thumb(img_match.group(1)) or ''
+            source_url = f'https://iis-lab.org/research/{slug}/' if slug else href
+        if not slug or slug in seen:
+            continue
+        seen.add(slug)
         title = h.unescape(title_match.group(1) if title_match else '')
         parts = re.split(r'\s*/\s*', title, 1)
         en = parts[0].strip()
         ja = parts[1].strip() if len(parts) > 1 else ''
+        # Japanese-only titles: keep as titleJa, leave titleEn empty.
+        if ja == '' and re.search(r'[\u3040-\u30ff\u4e00-\u9fff]', en):
+            ja, en = en, ''
         items.append(
             {
                 'slug': slug,
                 'titleEn': en,
                 'titleJa': ja,
-                'sourceUrl': href,
+                'sourceUrl': source_url,
                 'sourceThumb': img_match.group(1),
             }
         )

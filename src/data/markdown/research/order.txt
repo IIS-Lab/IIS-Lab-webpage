@@ -2,6 +2,7 @@ multi-ai-reading
 two-modes-reflection
 alter-ego-interview
 writing-discloure
+embroidery-tactile
 extraherics
 iot-prototyping
 group-mi-training
